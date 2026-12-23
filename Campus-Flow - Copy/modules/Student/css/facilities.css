@@ -1,0 +1,358 @@
+
+.facilities-content {
+    padding-top: 26px
+}
+
+.facilities-heading h2 {
+    margin: 0 0 7px;
+    color: #17243b;
+    font-size: 25px
+}
+
+.facilities-heading p,
+.section-heading p {
+    margin: 0;
+    color: #718096;
+    font-size: 13px
+}
+
+.facility-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0
+}
+
+.facility-stat {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px
+}
+
+.stat-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #edf3ff;
+    color: #315baf;
+    font-size: 21px
+}
+
+.facility-stat div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px
+}
+
+.facility-stat strong {
+    color: #1d2b45;
+    font-size: 16px
+}
+
+.facility-stat div span {
+    color: #778397;
+    font-size: 12px
+}
+
+.facilities-toolbar {
+    display: flex;
+    gap: 12px;
+    margin: 22px 0 25px
+}
+
+.facility-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex: 1;
+    min-width: 180px;
+    height: 43px;
+    padding: 0 13px;
+    background: #fff;
+    border: 1px solid #dfe5ee;
+    border-radius: 8px;
+    color: #8290a4
+}
+
+.facility-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font: inherit;
+    font-size: 13px
+}
+
+.facilities-toolbar select {
+    min-width: 155px;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #dfe5ee;
+    border-radius: 8px;
+    background: #fff;
+    color: #40506a;
+    font: inherit;
+    font-size: 13px
+}
+
+.section-heading {
+    margin-bottom: 15px
+}
+
+.section-heading h3 {
+    margin: 0 0 5px;
+    color: #1c2a42;
+    font-size: 17px
+}
+
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px
+}
+
+.facility-card {
+    padding: 19px;
+    background: #fff;
+    border: 1px solid #e7ecf3;
+    border-radius: 12px;
+    transition: transform .18s, box-shadow .18s
+}
+
+.facility-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 24px #1e325514
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 17px
+}
+
+.facility-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    background: #edf3ff;
+    color: #315baf;
+    font-size: 21px
+}
+
+.status {
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700
+}
+
+.status.available {
+    color: #187044;
+    background: #e8f7ee
+}
+
+.status.unavailable {
+    color: #a24a35;
+    background: #fff0eb
+}
+
+.facility-card small {
+    color: #6c7fa2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase
+}
+
+.facility-card h3 {
+    margin: 7px 0 8px;
+    color: #1d2b45;
+    font-size: 17px
+}
+
+.facility-card>p {
+    min-height: 42px;
+    margin: 0 0 17px;
+    color: #778397;
+    font-size: 12px;
+    line-height: 1.65
+}
+
+.facility-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 13px 0;
+    border-top: 1px solid #edf0f5;
+    color: #69778c;
+    font-size: 11px
+}
+
+.facility-card>button {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 7px;
+    padding: 10px 0 0;
+    border: 0;
+    border-top: 1px solid #edf0f5;
+    background: transparent;
+    color: #315baf;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.facility-card>button:hover {
+    color: #183c83
+}
+
+.facilities-empty {
+    padding: 30px;
+    text-align: center;
+    color: #718096;
+    background: #fff;
+    border: 1px dashed #d5deeb;
+    border-radius: 10px
+}
+
+.facilities-note {
+    margin-top: 20px;
+    color: #8994a5;
+    font-size: 11px;
+    line-height: 1.5
+}
+
+.facility-modal[hidden] {
+    display: none
+}
+
+.facility-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 18px
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: #0f192b8c
+}
+
+.modal-panel {
+    position: relative;
+    width: min(100%, 490px);
+    padding: 28px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 20px 60px #0003
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    border: 0;
+    background: transparent;
+    color: #64748b;
+    font-size: 27px;
+    cursor: pointer
+}
+
+.modal-panel>small {
+    color: #6c7fa2;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase
+}
+
+.modal-panel h2 {
+    margin: 7px 0 9px;
+    color: #1d2b45;
+    font-size: 22px
+}
+
+.modal-panel>p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.65
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin: 20px 0
+}
+
+.modal-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f6f8fc
+}
+
+.modal-grid span {
+    color: #8290a4;
+    font-size: 10px
+}
+
+.modal-grid strong {
+    color: #34435b;
+    font-size: 12px
+}
+
+.reserve-link {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: #315baf;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700
+}
+
+@media(max-width:900px) {
+    .facilities-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:650px) {
+    .facility-summary {
+        grid-template-columns: 1fr
+    }
+
+    .facilities-toolbar {
+        flex-direction: column
+    }
+
+    .facilities-toolbar select {
+        width: 100%
+    }
+
+    .facilities-grid {
+        grid-template-columns: 1fr
+    }
+
+    .modal-panel {
+        padding: 23px 18px
+    }
+}

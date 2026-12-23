@@ -1,0 +1,407 @@
+
+:root {
+  --navy: #1d4177;
+  --navy-dark: #193b70;
+  --blue: #2864e8;
+  --page-bg: #f3f6fb;
+  --card-border: #e0e7f0;
+  --text: #1d4177;
+  --muted: #65758d;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Hidden elements must stay hidden even when a class sets display. */
+[hidden] {
+  display: none !important;
+}
+
+.clubs-note.error,
+.events-note.error {
+  color: #B42318;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+}
+
+body {
+  background: #ffffff;
+}
+
+button, a {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(100%, 1200px);
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  background: var(--page-bg);
+}
+
+.sidebar {
+  width: 175px;
+  flex: 0 0 175px;
+  min-height: 100vh;
+  background: var(--navy);
+  color: var(--white);
+  padding: 22px 17px 24px;
+}
+
+.brand h2 {
+  margin: 0;
+  color: var(--white);
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.brand p {
+  margin: 9px 0 25px;
+  color: #d6e0ef;
+  font-size: 9px;
+}
+
+.side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.nav-link {
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  padding: 0 9px;
+  border-radius: 4px;
+  color: #f5f8fd;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.profile-link {
+  margin-top: 2px;
+}
+
+.logout-link {
+  margin-top: 22px;
+}
+
+.main-area {
+  min-width: 0;
+  flex: 1;
+  background: var(--page-bg);
+}
+
+.topbar {
+  height: 56px;
+  padding: 0 27px 0 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  position: relative;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  position: relative;
+}
+
+.notification-button {
+  border: 0;
+  border-radius: 5px;
+  padding: 8px 13px;
+  background: #f3f6fa;
+  color: #56677f;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.role-badge {
+  width: 91px;
+  height: 26px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.notification-popover {
+  position: absolute;
+  z-index: 5;
+  right: 0;
+  top: 39px;
+  width: 250px;
+  padding: 15px;
+  background: var(--white);
+  border: 1px solid var(--card-border);
+  border-radius: 7px;
+  box-shadow: 0 8px 24px rgba(25, 59, 112, 0.12);
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.notification-popover h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.notification-popover p {
+  margin: 0;
+  padding: 9px 0;
+  border-top: 1px solid #edf1f6;
+}
+
+.dashboard-content {
+  padding: 25px 33px 24px 21px;
+}
+
+.welcome h2 {
+  margin: 0 0 7px;
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.welcome p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 27px;
+}
+
+.stat-card {
+  min-height: 84px;
+  padding: 16px 25px;
+  background: var(--white);
+  border: 1px solid var(--card-border);
+  border-radius: 7px;
+}
+
+.stat-card p {
+  margin: 0 0 13px;
+  color: #71819a;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.stat-card strong {
+  color: var(--navy);
+  font-size: 21px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.information-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.info-card {
+  min-height: 231px;
+  padding: 18px 17px;
+  background: var(--white);
+  border: 1px solid var(--card-border);
+  border-radius: 7px;
+}
+
+.info-card h3,
+.quick-access h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 17px 0 0;
+}
+
+.info-card li {
+  margin: 0 0 19px;
+  color: #65748b;
+  font-size: 10px;
+}
+
+.quick-access {
+  margin-top: 22px;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 16px;
+  gap: 14px;
+}
+
+.quick-card {
+  width: 70px;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  color: var(--blue);
+  text-decoration: none;
+  font-size: 10px;
+  line-height: 1.25;
+}
+
+.quick-card:hover {
+  border-color: #b8c9e4;
+  background: #fbfcff;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--navy);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 160px;
+    flex-basis: 160px;
+  }
+
+  .dashboard-content {
+    padding-right: 20px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .app-shell {
+    position: relative;
+  }
+
+  .sidebar {
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 210px;
+    min-height: 100%;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease;
+    box-shadow: 8px 0 22px rgba(20, 45, 80, 0.12);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .topbar {
+    padding: 0 14px;
+    gap: 10px;
+  }
+
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  .topbar h1 {
+    font-size: 14px;
+    margin-right: auto;
+  }
+
+  .topbar-actions {
+    gap: 8px;
+  }
+
+  .role-badge {
+    width: 65px;
+  }
+
+  .dashboard-content {
+    padding: 22px 14px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .information-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card {
+    min-height: 180px;
+  }
+
+  .quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .notification-button {
+    padding: 7px 8px;
+    font-size: 8px;
+  }
+
+  .role-badge {
+    width: 55px;
+  }
+
+  .stat-card p {
+    white-space: normal;
+  }
+}
