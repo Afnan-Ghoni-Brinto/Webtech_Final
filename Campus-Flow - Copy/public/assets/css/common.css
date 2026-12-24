@@ -1,0 +1,157 @@
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/*Design variables*/
+:root{
+    --primary-color: #173B70;
+    --accent-color: #2563EB;
+
+    --background-color: #F4F7FB;
+    --white: #FFFFFF;
+
+    --text-color: #1F2937;
+    --secondary-text: #64748B;
+
+    --border-color: #E2E8F0;
+
+    --success-color: #16A34A;
+    --danger-color: #DC2626;
+
+    --font-family: 'Inter', sans-serif;
+}
+
+/*basic reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*body*/
+body{
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/*common button*/
+.btn-primary{
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-primary:hover{
+    background-color: #102C54;
+}
+
+/* Notification Component */
+
+.notification-wrapper {
+    position: relative;
+}
+
+.notification-btn {
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    margin-left: 5px;
+    border-radius: 50px;
+    background: #2563EB;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.notification-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 340px;
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    z-index: 1000;
+}
+
+.notification-dropdown.show {
+    display: block;
+}
+
+.notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.notification-header h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #173B70;
+}
+
+.notification-header button {
+    border: none;
+    background: none;
+    color: #2563EB;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.notification-item {
+    display: flex;
+    gap: 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #E2E8F0;
+    cursor: pointer;
+}
+
+.notification-item:hover {
+    background: #F4F7FB;
+}
+
+.notification-item.unread {
+    background: #EFF6FF;
+}
+
+.notification-item h4 {
+    margin: 0 0 5px;
+    font-size: 13px;
+    color: #173B70;
+}
+
+.notification-item p {
+    margin: 0 0 5px;
+    font-size: 12px;
+    color: #64748B;
+}
+
+.notification-item small {
+    font-size: 11px;
+    color: #94A3B8;
+}
+
+.notification-footer {
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: #64748B;
+}
